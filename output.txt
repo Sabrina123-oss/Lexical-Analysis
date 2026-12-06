@@ -1,0 +1,33 @@
+LIBRARY_FILE: stdio.h | Line: 1 | Column: 1
+KEYWORD: int | Line: 2 | Column: 1
+FUNCTION: main() | Line: 2 | Column: 5
+SYMBOL: { | Line: 2 | Column: 12
+SINGLE_LINE_COMMENT: // This is a single-line comment | Line: 3 | Column: 5
+MULTI_LINE_COMMENT: /* This is a
+       multi-line comment */ | Line: 4 | Column: 5
+KEYWORD: int | Line: 6 | Column: 5
+IDENTIFIER: x | Line: 6 | Column: 9
+ASSIGNMENT_OPERATOR: = | Line: 6 | Column: 11
+INTEGER_DECIMAL: 10 | Line: 6 | Column: 13
+SYMBOL: ; | Line: 6 | Column: 15
+KEYWORD: float | Line: 7 | Column: 5
+IDENTIFIER: y | Line: 7 | Column: 11
+ASSIGNMENT_OPERATOR: = | Line: 7 | Column: 13
+FLOAT_NUMBER: 20.5 | Line: 7 | Column: 15
+SYMBOL: ; | Line: 7 | Column: 19
+FUNCTION: if (x < y) | Line: 8 | Column: 5
+SYMBOL: { | Line: 8 | Column: 16
+IDENTIFIER: x | Line: 9 | Column: 9
+ASSIGNMENT_OPERATOR: += | Line: 9 | Column: 11
+INTEGER_DECIMAL: 1 | Line: 9 | Column: 14
+SYMBOL: ; | Line: 9 | Column: 15
+SYMBOL: } | Line: 10 | Column: 5
+IDENTIFIER: printf | Line: 11 | Column: 5
+SYMBOL: ( | Line: 11 | Column: 11
+STRING_LITERAL: "Hello, EDU!" | Line: 11 | Column: 12
+SYMBOL: ) | Line: 11 | Column: 25
+SYMBOL: ; | Line: 11 | Column: 26
+KEYWORD: return | Line: 12 | Column: 5
+INTEGER_DECIMAL: 0 | Line: 12 | Column: 12
+SYMBOL: ; | Line: 12 | Column: 13
+SYMBOL: } | Line: 13 | Column: 1
